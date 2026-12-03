@@ -1,0 +1,33 @@
+reference;nom;categorie;prix;quantite;seuil_alerte;fournisseur
+REF001;Souris sans fil;Périphérique;19.90;45;10;InfoDistrib
+REF002;Clavier mécanique AZERTY;Périphérique;79.90;12;5;InfoDistrib
+REF003;Écran 24 pouces Full HD;Écran;149.00;8;3;ScreenPro
+REF004;Écran 27 pouces 4K;Écran;329.99;2;3;ScreenPro
+REF005;Câble HDMI 2 m;Câble;9.90;120;20;CablePlus
+REF006;Câble USB-C 1 m;cable;7,50;80;20;CablePlus
+REF007;Disque SSD 1 To;Stockage;89.90;25;5;DataStore
+REF008;Disque dur externe 2 To;Stockage;;15;5;DataStore
+REF009;Clé USB 64 Go;Stockage;12.50;-4;10;DataStore
+REF010;  Webcam HD 1080p  ;Périphérique;49.90;18;5;InfoDistrib
+REF011;Casque audio USB;Audio;59.00;0;5;SoundMax
+REF012;Enceintes 2.0;audio;35.00;22;5;SoundMax
+REF013;;Périphérique;25.00;10;5;InfoDistrib
+REF014;Routeur Wi-Fi 6;Réseau;129.00;7;3;NetLink
+REF015;Switch 8 ports Gigabit;Réseau;39.90;14;4;NetLink
+REF016;Câble RJ45 Cat6 5 m;Câble;6.90;200;30;CablePlus
+REF005;Câble HDMI 2 m;Câble;9.90;120;20;CablePlus
+REF017;Carte graphique 8 Go;Composant;abc;3;2;GPUWorld
+REF018;Processeur 8 cœurs;Composant;289.00;6;2;ChipCenter
+REF019;Barrette RAM 16 Go DDR5;Composant;64.90;30;8;ChipCenter
+REF020;Alimentation 650 W;Composant;84.00;9;3;ChipCenter
+REF021;Tapis de souris XXL;Accessoire;14.90;60;10;InfoDistrib
+REF022;Support écran double;Accessoire;45.00;4;5;ScreenPro
+REF023;Hub USB 4 ports;Accessoire;19.00;35;10;CablePlus
+REF024;Imprimante laser;Impression;199.00;3;2;PrintCo
+REF025;Cartouche toner noir;Impression;-59.00;20;5;PrintCo
+;Onduleur 1000 VA;Énergie;139.00;5;2;PowerSafe
+REF027;Multiprise parafoudre;Énergie;24.90;40;10;PowerSafe
+REF028;Point d'accès Wi-Fi;Réseau;89.00;6;;NetLink
+REF029;Micro USB podcast;Audio;69.90;11;3;SoundMax
+REF030;Station d'accueil USB-C;Accessoire;119.00;5;3;
+REF031;Écran 32 pouces incurvé;ecran;399.00
