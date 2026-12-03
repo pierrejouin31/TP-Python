@@ -1,13 +1,12 @@
-# Journal de bord IA – Équipe <nom>
+# Journal de bord IA – Équipe Ange-Kevin, Josué, Pierre
 
 > À remplir **au fil de l'eau**, après chaque interaction importante avec un agent. Ce journal alimente directement la partie 7 de votre rapport. 3 minutes par entrée suffisent.
 
 | Heure | Étape | Agent | Prompt envoyé (résumé) | Réponse retenue | Ce que nous avons modifié / rejeté et pourquoi |
 |---|---|---|---|---|---|
-| | 1 et 2 | Claude (chat) | Rédaction du backlog produit (user stories, priorisation MoSCoW) et du document de conception (architecture en couches, tableau RG → fonction, tables) | `backlog.md` et `conception.md`, rédigés par Claude (chat) | À compléter par l'équipe : ce que nous avons modifié ou rejeté |
+| 03/12 11h | 1 et 2 | Claude (chat) | Rédaction du backlog produit (user stories, priorisation MoSCoW) et du document de conception (architecture en couches, tableau RG → fonction, tables) | `backlog.md` et `conception.md`, rédigés par Claude (chat) | Aucune modification : documents gardés tels quels |
 | 03/12 | 3 à 9 | Claude Code (Opus 5.5), hors des 4 agents du kit | « Complète tous les squelettes (csv_service, config, validation, schema.sql, database, metier, main) en respectant RG1 à RG10, puis écris au moins 8 tests pytest. » | Tout le code des fichiers .py, schema.sql et 40 tests, bonus compris, générés en une seule séance | Rien modifié à ce stade. Non retenu par l'IA elle-même : le paramètre bonus `chemin_ventes` de `reinitialiser_et_importer` (consigne : ne pas changer les signatures). Choix hors guide à savoir justifier : encodage `utf-8-sig`, filet `except Exception` dans le menu. |
-| | | | | | |
-| | | | | | |
+| 03/12 16h | 8 et 10 | Claude (chat) | « Le choix 1 du menu semble tourner en boucle » ; finalisation README, backlog, préparation de la soutenance | Ce n'était pas un bug : le menu se réaffichait et cachait le résultat. Ajout d'une pause « Appuyez sur Entrée » dans `main.py`. README complété, backlog coché après vérification, fiche `SOUTENANCE.md` | Gardé tel quel |
 | | | | | | |
 | | | | | | |
 

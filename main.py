@@ -141,6 +141,12 @@ def main():
             # Filet de sécurité : le menu ne doit jamais planter.
             connexion.rollback()
             print(f"Erreur inattendue : {e}")
+        # Pause après chaque action, réussie ou non : sans elle, le menu se réaffiche
+        # aussitôt et cache le résultat ou le message d'erreur.
+        try:
+            input("\nAppuyez sur Entrée pour revenir au menu...")
+        except (KeyboardInterrupt, EOFError):
+            break
     connexion.close()
     print("Au revoir !")
 
